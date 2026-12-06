@@ -2,7 +2,7 @@
 
 **Customer:** Retail shop / FMCG distributor
 **Stack:** Python, pandas, SQL (SQLite), Streamlit
-
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](APNA-LINK)
 ## Problem
 Shop owners usually make sales and stock reports by hand in Excel. This is slow,
 and slow-moving stock or items about to run out are noticed too late.
