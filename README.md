@@ -1,5 +1,6 @@
 # Retail Sales Analytics Dashboard
 
+![Profile Views](https://komarev.com/ghpvc/?username=waqasnadeem6654-tech&label=Profile%20Views&color=blue&style=flat)
 **Customer:** Retail shop / FMCG distributor
 **Stack:** Python, pandas, SQL (SQLite), Streamlit
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](APNA-LINK)
